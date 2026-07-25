@@ -29,9 +29,9 @@
 
 <br/>
 
-I'm a final year CS student at IIIT Bhopal, and most of my time goes into figuring out how things actually work underneath — not just using a library, but understanding why it exists in the first place. That's why NexusDB has a hand-written HNSW index instead of a wrapper around FAISS, and why Aegis DPI parses raw PCAP bytes instead of calling a packet-capture library.
+I'm a final year CS student at IIIT Bhopal, and most of my time goes into figuring out how things actually work underneath rather than just using a library, but understanding why it exists in the first place. That's why NexusDB has a hand-written HNSW index instead of a wrapper around FAISS, and why Aegis DPI parses raw PCAP bytes instead of calling a packet-capture library.
 
-Outside of building, I co-coordinate **Xploit**, IIIT Bhopal's cybersecurity club (700+ members) — I design CTF challenges myself rather than just hosting them, because teaching someone to think like an attacker is a very different skill from teaching them to patch a known CVE. I hold **AIR 87 nationally** in web exploitation CTF and have competed in 25+ CTFs internationally.
+Outside of building, I co-coordinate **Xploit**, IIIT Bhopal's cybersecurity club (700+ members). I design CTF challenges myself rather than just hosting them, because teaching someone to think like an attacker is a very different skill from teaching them to patch a known CVE. I hold **AIR 87 nationally** in web exploitation CTF and have competed in 25+ CTFs internationally.
 
 Currently deep in Azure red teaming (CARTP) and rebuilding ASTRA to generate its own threat intelligence instead of relying on third-party APIs. Always happy to talk security, systems, or why your favorite library is secretly slower than it should be.
 
@@ -40,9 +40,9 @@ Currently deep in Azure red teaming (CARTP) and rebuilding ASTRA to generate its
 ## ⚡ Currently Building
 
 ```
-[■■■■■■■■■□□] ASTRA v2 — Adding self-extracted C2/IOC detection + campaign correlation graph
-[■■■□□□□□□□] CARTP — Altered Security's Azure Red Team certification, in progress
-[■■□□□□□□□□] Writing technical breakdowns of ASTRA's architecture — first post coming soon
+[■■■■■■■■■□□] ASTRA v2: adding self-extracted C2/IOC detection + campaign correlation graph
+[■■■□□□□□□□] CARTP: Altered Security's Azure Red Team certification, in progress
+[■■□□□□□□□□] Writing technical breakdowns of ASTRA's architecture: first post coming soon
 ```
 
 <br/>
@@ -88,23 +88,23 @@ Currently deep in Azure red teaming (CARTP) and rebuilding ASTRA to generate its
 <tr>
 <td width="15%" align="center">🔍</td>
 <td>
-<b><a href="https://github.com/wayalbhushan/A.S.T.R.A">ASTRA</a></b> — Android Malware Intelligence Platform<br/>
-<sub>Dual-model ML ensemble (94.27% / 99.1% accuracy) + a <b>Certificate Pivot Engine</b> that correlates signing certificates across scans to expose malware campaigns sharing infrastructure — not just single-file detection. Async pipeline (Celery + Redis), SHAP explainability on every verdict, STIX 2.1 IOC export.</sub><br/>
+<b><a href="https://github.com/wayalbhushan/A.S.T.R.A">ASTRA</a></b>: Android Malware Intelligence Platform<br/>
+<sub>Dual-model ML ensemble (94.27% / 99.1% accuracy) + a <b>Certificate Pivot Engine</b> that correlates signing certificates across scans to expose malware campaigns sharing infrastructure, not just single-file detection. Async pipeline (Celery + Redis), SHAP explainability on every verdict, STIX 2.1 IOC export.</sub><br/>
 <code>Python · Flask · Celery · Redis · PostgreSQL · Docker</code>
 </td>
 </tr>
 <tr>
 <td align="center">⚡</td>
 <td>
-<b><a href="https://github.com/wayalbhushan/NexusDB">NexusDB</a></b> — Bare-Metal Vector Engine & RAG<br/>
-<sub>Custom HNSW index built from scratch in C++17 — 5.4× lower query latency than brute force. Fully offline LLM RAG pipeline via Ollama, zero cloud dependency. Custom C++ HTTP server, Next.js observability console.</sub><br/>
+<b><a href="https://github.com/wayalbhushan/NexusDB">NexusDB</a></b>: Bare-Metal Vector Engine & RAG<br/>
+<sub>Custom HNSW index built from scratch in C++17, achieving 5.4× lower query latency than brute force. Fully offline LLM RAG pipeline via Ollama, zero cloud dependency. Custom C++ HTTP server, Next.js observability console.</sub><br/>
 <code>C++17 · HNSW · SIMD/AVX · Ollama · Next.js</code>
 </td>
 </tr>
 <tr>
 <td align="center">🛡️</td>
 <td>
-<b><a href="https://github.com/wayalbhushan/aegis-dpi">Aegis DPI</a></b> — Multithreaded Deep Packet Inspection Engine<br/>
+<b><a href="https://github.com/wayalbhushan/aegis-dpi">Aegis DPI</a></b>: Multithreaded Deep Packet Inspection Engine<br/>
 <sub>1 reader → 4 load-balancers → 16 workers processing 580K+ packets. Manual PCAP parsing, TLS SNI extraction, cache-line-aware lock-free concurrency (alignas(64), atomics, shared_mutex).</sub><br/>
 <code>C++17 · Multithreading · Networking · CMake</code>
 </td>
@@ -112,7 +112,7 @@ Currently deep in Azure red teaming (CARTP) and rebuilding ASTRA to generate its
 <tr>
 <td align="center">💰</td>
 <td>
-<b><a href="https://github.com/wayalbhushan/FinTrack">FinTrack</a></b> — Personal Finance REST API<br/>
+<b><a href="https://github.com/wayalbhushan/FinTrack">FinTrack</a></b>: Personal Finance REST API<br/>
 <sub>Production Spring Boot API with Spring Security multi-tenant isolation (zero IDOR), JWT with token blacklisting, full unit/integration/E2E test suite, auto-resolving schema migrations.</sub><br/>
 <code>Java · Spring Boot · PostgreSQL · Docker</code>
 </td>
@@ -120,7 +120,7 @@ Currently deep in Azure red teaming (CARTP) and rebuilding ASTRA to generate its
 <tr>
 <td align="center">🔐</td>
 <td>
-<b>BFV-PQC</b> — Post-Quantum Batch Authentication for IoT<br/>
+<b>BFV-PQC</b>: Post-Quantum Batch Authentication for IoT<br/>
 <sub>BFV Homomorphic Encryption reducing IoT verification from O(N) to O(1). ~2ms stable decryption, 5.4× lower cost than Falcon. Formally validated against replay/MITM/KCI/ESL attack models under RLWE hardness. Supervised research, IIIT Bhopal.</sub><br/>
 <code>Python · Pyfhel · Lattice Cryptography</code>
 </td>
@@ -128,7 +128,7 @@ Currently deep in Azure red teaming (CARTP) and rebuilding ASTRA to generate its
 <tr>
 <td align="center">🔗</td>
 <td>
-<b><a href="https://github.com/wayalbhushan/Identity-Reconciliation">Identity Reconciliation</a></b> — Concurrency Resolution Engine<br/>
+<b><a href="https://github.com/wayalbhushan/Identity-Reconciliation">Identity Reconciliation</a></b>: Concurrency Resolution Engine<br/>
 <sub>Merges fragmented identity clusters via graph connected-components. Strict ACID transactions in Postgres to prevent TOCTOU race conditions.</sub><br/>
 <code>Node.js · TypeScript · Postgres</code>
 </td>
@@ -136,7 +136,7 @@ Currently deep in Azure red teaming (CARTP) and rebuilding ASTRA to generate its
 <tr>
 <td align="center">🔓</td>
 <td>
-<b><a href="https://github.com/wayalbhushan/vaultx">VaultX</a></b> — Secure Secrets Manager<br/>
+<b><a href="https://github.com/wayalbhushan/vaultx">VaultX</a></b>: Secure Secrets Manager<br/>
 <sub>JWT with refresh cycles, 2FA, AES-256-CBC encryption at rest, automated rate-limiting and abuse detection, immutable audit logging.</sub><br/>
 <code>React · Node.js · MongoDB</code>
 </td>
@@ -148,22 +148,24 @@ Currently deep in Azure red teaming (CARTP) and rebuilding ASTRA to generate its
 ## 🏆 Achievements & Leadership
 
 - 🥇 **AIR 87 nationally** in web exploitation CTF · competed in 25+ international CTFs
-- 🎯 Co-Coordinator, **Xploit** — IIIT Bhopal Cybersecurity Club (700+ members, 20+ live competitions designed & run)
+- 🎯 Co-Coordinator, **Xploit**, IIIT Bhopal Cybersecurity Club (700+ members, 20+ live competitions designed & run)
 - 🚩 Co-founded **RootRush CTF** (300+ participants)
-- 🔐 AppSec Intern at **TCR Security** — real-world penetration testing, OWASP Top 10 remediation
-- 🕵️ Information Security Intern at **NIT Bhopal** — forensic log analysis, Windows Audit Policy, incident response
+- 🔐 AppSec Intern at **TCR Security**, real-world penetration testing, OWASP Top 10 remediation
+- 🕵️ Information Security Intern at **NIT Bhopal**, forensic log analysis, Windows Audit Policy, incident response
 
 <br/>
 
 ## 📊 Telemetry & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wayalbhushan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" alt="GitHub Stats" height="165"/>
-  <img src="https://streak-stats.demolab.com/?user=wayalbhushan&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
+  <img src="https://img.shields.io/badge/Public%20Repos-7+-00FF41?style=for-the-badge&logo=github" alt="Repos"/>
+  <img src="https://img.shields.io/badge/Primary%20Language-C%2B%2B%20%7C%20Python-00FF41?style=for-the-badge&logo=cplusplus" alt="Languages"/>
+  <img src="https://img.shields.io/badge/Focus-Systems%20%2B%20Security-00FF41?style=for-the-badge&logo=hackthebox" alt="Focus"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wayalbhushan&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Top Languages"/>
+  <img src="https://img.shields.io/badge/CTF%20Rank-AIR%2087%20National-red?style=for-the-badge" alt="CTF Rank"/>
+  <img src="https://img.shields.io/badge/CTFs%20Played-25%2B%20International-red?style=for-the-badge" alt="CTFs"/>
 </div>
 
 <br/>
