@@ -29,9 +29,11 @@
 
 <br/>
 
-I'm a final year CS student at IIIT Bhopal working at the intersection of **applied security, systems programming, and machine learning**. I build things from the ground up — malware detection pipelines, vector databases, packet inspection engines — because I want to understand how the "black box" actually works, not just call an API and move on.
+I'm a final year CS student at IIIT Bhopal, and most of my time goes into figuring out how things actually work underneath — not just using a library, but understanding why it exists in the first place. That's why NexusDB has a hand-written HNSW index instead of a wrapper around FAISS, and why Aegis DPI parses raw PCAP bytes instead of calling a packet-capture library.
 
-Co-Coordinator of **Xploit**, IIIT Bhopal's cybersecurity club (700+ members), and I hold **AIR 87 nationally** in web exploitation CTF.
+Outside of building, I co-coordinate **Xploit**, IIIT Bhopal's cybersecurity club (700+ members) — I design CTF challenges myself rather than just hosting them, because teaching someone to think like an attacker is a very different skill from teaching them to patch a known CVE. I hold **AIR 87 nationally** in web exploitation CTF and have competed in 25+ CTFs internationally.
+
+Currently deep in Azure red teaming (CARTP) and rebuilding ASTRA to generate its own threat intelligence instead of relying on third-party APIs. Always happy to talk security, systems, or why your favorite library is secretly slower than it should be.
 
 <br/>
 
@@ -75,7 +77,7 @@ Co-Coordinator of **Xploit**, IIIT Bhopal's cybersecurity club (700+ members), a
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,nodejs,postgres,mongodb,docker,aws,azure,linux,git,bash,react,nextjs&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,js,ts,nodejs,react,nextjs,express,postgres,mongodb,mysql,redis,docker,aws,azure,linux,git,github,bash,vscode&theme=dark" alt="Tech Stack" />
 </p>
 
 <br/>
@@ -156,12 +158,12 @@ Co-Coordinator of **Xploit**, IIIT Bhopal's cybersecurity club (700+ members), a
 ## 📊 Telemetry & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=wayalbhushan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=wayalbhushan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" alt="GitHub Stats" height="165"/>
   <img src="https://streak-stats.demolab.com/?user=wayalbhushan&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=wayalbhushan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wayalbhushan&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800" alt="Top Languages"/>
 </div>
 
 <br/>
